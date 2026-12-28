@@ -1,0 +1,11 @@
+{
+  "version": "19.56994.2",
+  "releasedAt": "2026-12-28T03:22:34Z",
+  "format": "tar.gz",
+  "asset": {
+    "url": "https://github.com/tonyous/carrera-code-releases/releases/download/v19.56994.2/carrera-code-19.56994.2.tar.gz",
+    "sha256": "8b83d723e28b02f06e1d298f8763ea173e675e98f0fde989c613e497f6440fef",
+    "size": 529241037
+  },
+  "notes": "Carrera Code update channel test release: GitHub in-app updater, offline seed of official and knowledge-work plugins plus managed desktop skills."
+}
