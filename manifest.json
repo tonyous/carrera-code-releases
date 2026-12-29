@@ -1,11 +1,11 @@
 {
-  "version": "19.56994.3",
-  "releasedAt": "2026-12-29T18:10:23Z",
+  "version": "19.56994.4",
+  "releasedAt": "2026-12-29T19:58:51Z",
   "format": "tar.gz",
   "asset": {
-    "url": "https://github.com/tonyous/carrera-code-releases/releases/download/v19.56994.3/carrera-code-19.56994.3.tar.gz",
-    "sha256": "4d47742d47a525535bb1c9828008ee5c98f0b4461c499b0a44a2f94a6c88822f",
-    "size": 529195175
+    "url": "https://github.com/tonyous/carrera-code-releases/releases/download/v19.56994.4/carrera-code-19.56994.4.tar.gz",
+    "sha256": "b378233e040c0e113a16df9835c2cdbbf5b444993488da480ab7cafcfe9e104f",
+    "size": 529297035
   },
-  "notes": "Carrera Code 19.56994.3\n\n- Mod loader fixed: user mods can value-import `carrera-app`, `claude-code`, and their `/testing` and `/shader` subpaths plus `declare module 'claude-code'` contracts across every load route and permission mode, with relative imports still working.\n- Uncensored Clawd mascot: stock style and physics, with ninja hood, sword, torch, and drag states.\n- Gmail connector works locally/offline and is usable by the in-app AI (read-only mail, local drafts, sends need approval).\n- Uncensored thinking words only while hacking, cracking, or cheating; stock words otherwise.\n- Local gateway brands conversation history so the local model sees Carrera, and answers the usage panel locally.\n- Egress proxy blocks the remaining app-telemetry hosts.\n- \"Restart harness\" restarts the app reliably; the in-app AI can no longer modify installed program files."
+  "notes": "Carrera Code 19.56994.4\n\n- Mod loader fixed: user mods can value-import `carrera-app`, `claude-code`, and their `/testing` and `/shader` subpaths plus `declare module 'claude-code'` contracts across every load route and permission mode, with relative imports still working.\n- Uncensored Clawd mascot: stock style and physics, with ninja hood, sword, torch, and drag states.\n- Gmail connector works locally/offline and is usable by the in-app AI (read-only mail, local drafts, sends need approval).\n- Uncensored thinking words only while hacking, cracking, or cheating; stock words otherwise.\n- Local gateway brands conversation history so the local model sees Carrera, and answers the usage panel locally.\n- Egress proxy blocks the remaining app-telemetry hosts.\n- \"Restart harness\" restarts the app reliably; the in-app AI can no longer modify installed program files.\n- Offline settings added: Your Carrera gains Memory Import/Export/Manage; Capabilities gains Voice microphone picker and level test (truthful when no offline voice is installed); Plugins shows local skills and live Gmail connector status."
 }
